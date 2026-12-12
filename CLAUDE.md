@@ -84,9 +84,9 @@ To check the lid mapping, use external-display clamshell mode; `pmset -b disable
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold/Mkmf framework
-- `~/dev/src/github.com/bash0C7/rb-corebluetooth-mac` — CoreBluetooth scan/connect (this gem only lists paired devices)
-- `~/dev/src/github.com/bash0C7/rb-av-foundation-mac` — camera capture
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold/Mkmf framework
+- `~/dev/src/github.com/minishibakobo/rb-corebluetooth-mac` — CoreBluetooth scan/connect (this gem only lists paired devices)
+- `~/dev/src/github.com/minishibakobo/rb-av-foundation-mac` — camera capture
 
 ## Environment requirements
 
