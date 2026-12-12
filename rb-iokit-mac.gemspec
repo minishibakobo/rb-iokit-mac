@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby binding for macOS IOKit host-state signals"
   spec.description = "Reads root-free, public/stable IOKit signals from Ruby on macOS / Apple Silicon: battery, power adapter, clamshell, idle, thermal state, USB device enumeration, Bluetooth paired devices. Built on top of swift_gem. SPU HID sensors (ambient light, accelerometer, gyroscope, lid angle) live in a separate rb-spu-hid-mac gem."
-  spec.homepage = "https://github.com/bash0C7/rb-iokit-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-iokit-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-iokit-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-iokit-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|

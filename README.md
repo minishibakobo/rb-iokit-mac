@@ -13,7 +13,7 @@ Ruby binding for macOS host-state signals from IOKit, IOPS, IOBluetooth, and Fou
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-iokit-mac.git
+git clone https://github.com/minishibakobo/rb-iokit-mac.git
 cd rb-iokit-mac
 bundle install
 bundle exec rake compile
